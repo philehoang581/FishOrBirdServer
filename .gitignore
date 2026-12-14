@@ -1,0 +1,28 @@
+## .NET build & cache
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## Publish & runtime temp
+publish/
+[Pp]ublish[Pp]rofiles/
+*.pid
+*.seed
+*.pid.lock
+
+## Local secrets & runtime JSON data (nếu có sinh file JSON tạm)
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+data/*.json
